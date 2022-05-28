@@ -1,1 +1,1 @@
-hello
+# You are welcome to read any page on this wiki.
