@@ -1,0 +1,1 @@
+#### The QWS Wiki was created with the goal of assisting people with our software and assisting them in understanding how our programme actually works.
