@@ -1,2 +1,1 @@
 ## The QWS Wiki was created with the goal of assisting people with our software and assisting them in understanding how our programme actually works.
-> ![QWS v1 Wireframe](https://raw.githubusercontent.com/parth25sareen/Quick-Workspace-Setup/main/Img/Wireframe.png)
